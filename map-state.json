@@ -5176,6 +5176,22 @@
       "dependencyType": "",
       "inheritOverlordColor": true,
       "hideMapLabel": false
+    },
+    "country_205": {
+      "id": "country_205",
+      "name": "Белуджистан",
+      "color": "#c15e33",
+      "flagUrl": "",
+      "capital": null,
+      "population": null,
+      "gdp": null,
+      "cities": [],
+      "tgLink": "",
+      "description": "",
+      "overlordId": null,
+      "dependencyType": "",
+      "inheritOverlordColor": true,
+      "hideMapLabel": true
     }
   },
   "provinceOwners": {
@@ -7570,6 +7586,7 @@
     "OMN-4836": "country_1",
     "OMN-5496": "country_1",
     "OMN-5497": "country_1",
+    "PAK-1108": "country_205",
     "PAK-1109": "country_81",
     "PAK-1110": "country_80",
     "PAK-1111": "country_81",
