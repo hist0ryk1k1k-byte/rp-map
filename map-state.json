@@ -5064,6 +5064,22 @@
       "dependencyType": "Зависимая территория",
       "inheritOverlordColor": true,
       "hideMapLabel": false
+    },
+    "country_198": {
+      "id": "country_198",
+      "name": "Вільне князівство Нурістан",
+      "color": "#85ffd0",
+      "flagUrl": "",
+      "capital": null,
+      "population": null,
+      "gdp": null,
+      "cities": [],
+      "tgLink": "",
+      "description": "",
+      "overlordId": null,
+      "dependencyType": "",
+      "inheritOverlordColor": true,
+      "hideMapLabel": false
     }
   },
   "provinceOwners": {
@@ -5072,6 +5088,7 @@
     "AFG-1742": "country_110",
     "AFG-1747": "country_110",
     "AFG-1749": "country_110",
+    "AFG-1761": "country_198",
     "AIA-5114": "country_98",
     "AIA-5115": "country_98",
     "AIA-5116": "country_98",
