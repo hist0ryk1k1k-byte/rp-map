@@ -1135,7 +1135,7 @@
         "lng": 28.8825
       },
       "population": 127240,
-      "gdp": 7929,
+      "gdp": 8135,
       "cities": [
         {
           "id": "city_mwqhxbxozoxq",
@@ -1295,7 +1295,7 @@
         }
       ],
       "tgLink": "https://t.me/Eastern_Roman_Empire_RP",
-      "description": "Республіка римського зразка в східному середземноморʼї. Лідер в галузі високих технологій. Держава відома своїм військово морським флотом. \n\nДержавна валюта: Ромейський Солід \nВасилевс: Чезаре Талассаріс \nДержавна мова: грецька, турецька, єгипетська арабська, коптська ",
+      "description": "Республіка римського зразка в східному середземноморʼї. Лідер в галузі високих технологій. Держава відома своєю авіапромисловістю, та військово-морським флотом. \n\nДержавна валюта: Ромейський Солід \nВасилевс: Чезаре Талассаріс \nДержавна мова: грецька, турецька, єгипетська арабська, коптська ",
       "overlordId": null,
       "dependencyType": "",
       "inheritOverlordColor": true,
@@ -57103,5 +57103,36 @@
       }
     }
   ],
-  "provinceNames": {}
+  "provinceNames": {
+    "TUR-2229": "Anteia",
+    "TUR-2230": "Smyrna",
+    "TUR-2238": "Pergamon",
+    "TUR-2239": "Dardanes",
+    "TUR-2240": "Adrianopole",
+    "TUR-2241": "Arcadiopole",
+    "TUR-2242": "Radestus",
+    "TUR-2264": "Prusa",
+    "TUR-2265": "Constantinopole",
+    "TUR-2266": "Nicomedia",
+    "TUR-2267": "Sangarios",
+    "TUR-2268": "Claudiopolis",
+    "TUR-2269": "Dorylaeon",
+    "TUR-2270": "Kastamone",
+    "TUR-2271": "Attalis",
+    "TUR-2277": "Magnesia",
+    "TUR-2278": "Makri",
+    "TUR-2285": "Zephyrion",
+    "TUR-2287": "Cappadocia",
+    "TUR-2289": "Antiochia",
+    "TUR-2292": "Kerasunt",
+    "TUR-2293": "Polemonion",
+    "TUR-2295": "Sebastea",
+    "TUR-2296": "Amisos",
+    "TUR-2299": "Theodosipolis",
+    "TUR-2301": "Rizaion",
+    "TUR-2302": "Trebizond",
+    "TUR-3008": "Ancyra",
+    "TUR-3010": "Heraclea",
+    "TUR-3011": "Iconion"
+  }
 }
