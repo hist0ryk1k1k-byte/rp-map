@@ -5044,6 +5044,26 @@
       "dependencyType": "Община",
       "inheritOverlordColor": true,
       "hideMapLabel": false
+    },
+    "country_197": {
+      "id": "country_197",
+      "name": "Сполучені Штати Кавказу",
+      "color": "#1a6b0a",
+      "flagUrl": "",
+      "capital": {
+        "name": "Соьлжа-Г'ала",
+        "lat": 43.3571,
+        "lng": 45.6372
+      },
+      "population": null,
+      "gdp": null,
+      "cities": [],
+      "tgLink": "",
+      "description": "",
+      "overlordId": "country_12",
+      "dependencyType": "Зависимая территория",
+      "inheritOverlordColor": true,
+      "hideMapLabel": false
     }
   },
   "provinceOwners": {
@@ -7718,6 +7738,7 @@
     "RUS-2167": "country_11",
     "RUS-2279": "country_11",
     "RUS-2280": "country_11",
+    "RUS-2303": "country_197",
     "RUS-2304": "country_11",
     "RUS-2305": "country_11",
     "RUS-2306": "country_11",
@@ -7780,6 +7801,8 @@
     "RUS-2401": "country_11",
     "RUS-2402": "country_11",
     "RUS-2403": "country_11",
+    "RUS-2416": "country_197",
+    "RUS-2417": "country_197",
     "RUS-2602": "country_11",
     "RUS-2603": "country_11",
     "RUS-2605": "country_35",
